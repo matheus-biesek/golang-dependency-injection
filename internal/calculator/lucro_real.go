@@ -1,6 +1,6 @@
 package calculator
 
-import "github.com/biesek/golang-dependency-injection/tax"
+import "github.com/matheus-biesek/golang-dependency-injection/tax"
 
 // LucroReal implementa o cálculo de impostos pelo regime Lucro Real
 type LucroReal struct{}

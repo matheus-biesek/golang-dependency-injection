@@ -5,8 +5,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/biesek/golang-dependency-injection/internal/calculator"
-	"github.com/biesek/golang-dependency-injection/tax"
+	"github.com/matheus-biesek/golang-dependency-injection/internal/calculator"
+	"github.com/matheus-biesek/golang-dependency-injection/tax"
 )
 
 // NewTaxCalculator cria uma instância de Calculator baseado na variável de ambiente TAX_REGIME

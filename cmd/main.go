@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/biesek/golang-dependency-injection/internal/factory"
+	"github.com/matheus-biesek/golang-dependency-injection/internal/factory"
 )
 
 func main() {

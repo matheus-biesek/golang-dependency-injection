@@ -68,10 +68,11 @@ tax := calculator.Calculate(revenue)
 
 ## Como Executar
 
-### 1. Inicializar o módulo Go
+### 1. Clonar o repositório
 
 ```bash
-go mod init github.com/biesek/golang-dependency-injection
+git clone https://github.com/matheus-biesek/golang-dependency-injection.git
+cd golang-dependency-injection
 go mod tidy
 ```
 
